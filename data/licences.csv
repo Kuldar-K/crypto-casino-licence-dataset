@@ -1,0 +1,12 @@
+slug,name,licence_type,licence_number,entity,jurisdiction,source_url,date_checked,restricted_geo,geo_verified,kyc_status
+flush,Flush.com,Anjouan,,Fordegens Limitada,Anjouan,,,AF;CA-ON;CA-NB;CN;CU;CF;CD;HT;IR;IQ;IL;LY;MM;KP;RU;SO;SS;SY;GB;US;YE;VE,true,no-kyc-standard
+biggerz,BiggerZ,Anjouan,ALSI-202504023-FI1,CDK PLAY INC SRL (Costa Rica reg. 3-102-919705),Anjouan,,,FR;GB;US,true,no-kyc-standard
+winbolt,Winbolt,Curaçao Gaming Authority,OGL/2024/165/0185,Gareton B.V. (StarzPartners),Curaçao,,2026-12-10,US;GB;ES;FR;NL;BE;PT;PL;CZ;SK;HU;RO;BG;LV;LT;EE;RS;GE;UA;BR;JM;IL;GR;CY;BY;RU,true,risk-based-kyc
+bitstarz,Bitstarz,Curacao Gaming License,OGL/2024/165/0185,,Curaçao,,,US;PR;GR;GB;IM;JE;GI;ES;FR;NL;IL;LT;SK;BE;CW;AO;AL;IQ;JM;UG;PK;IR;PA;LB;ZW;MU;NI;YE;CF;CI;SD;LR;SY;KY;SO;CG;KP;ER;HT;SL;ET;MM;SS;BF;LY;ML;BB;RW;CZ;RS;CU;PT;GE;HU;UA;BY;EE;BG;LV;LI;PL;RO;CY;BR;RU,true,risk-based-kyc
+bets-io,Bets.io,Anjouan,ALSI-202410047-FI2,Tessera Limited S.R.L.,Anjouan,,,,false,no-kyc-standard
+qzino,QZINO,Anjouan,,,Anjouan,,,,false,no-kyc-standard
+cryptocasino,CryptoCasino,Tobique Gaming Commission,0000111,,Tobique,,,,false,no-kyc-standard
+betmode,Betmode,Anjouan,ALSI-202411002-FI1,,Anjouan,,,AT;FR;DE;NL;ES;KM;GB;US,true,required
+crypto-games,Crypto-Games,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
+playbc-fun,PlayBC.fun,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
+jackbit,JackBit,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
