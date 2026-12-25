@@ -1,5 +1,7 @@
 # crypto-casino-licence-dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626775.svg)](https://doi.org/10.5281/zenodo.25626775)
+
 Verified licence and market-access fields for the crypto casinos tracked by [CryptoGambling.best](https://cryptogambling.best/how-we-rate/). MIT licensed.
 
 **Last checked:** 2026-12-10
@@ -32,3 +34,8 @@ Only fields present in or directly parsed from the published `license` / `operat
 ## Verification method
 
 See [How we rate](https://cryptogambling.best/how-we-rate/) for the five-pillar methodology and review sources. This dataset is a machine-readable mirror of verified ranking fields, not legal advice.
+
+## Citation
+
+Archived on Zenodo: concept DOI (all versions) https://doi.org/10.5281/zenodo.25626775 — this release v1.0.0: https://doi.org/10.5281/zenodo.25626776
+Archived source snapshot on Software Heritage: `swh:1:snp:1456f61a1650922a26120be47f8d8f708520f5e0`
