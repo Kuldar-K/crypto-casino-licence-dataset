@@ -1,13 +1,14 @@
 {
  "dataset": "crypto-casino-licence-dataset",
- "description": "Verified crypto casino licence and market-access fields. Rows 1-11 come from CryptoGambling.best rankings with source_url filled where an official register or validator entry exists; rows 12-27 were added on 2026-12-26 from the Anjouan Gaming public licence register and the Kahnawà:ke Gaming Commission permit-holder list.",
+ "description": "Verified crypto casino licence and market-access fields. Rows 1-11 come from the CryptoGambling.best rankings snapshot; rows 12-33 were added on 2026-12-26 from official regulator registers: Anjouan Gaming public licence register, Curaçao Gaming Authority per-licence check pages, Tobique Gaming Commission, Kahnawà:ke Gaming Commission permit holders.",
  "source": "https://cryptogambling.best/how-we-rate/",
  "last_checked": "2026-12-26",
  "sources": {
   "anjouan": "https://anjouangaming.com/license-register/",
   "curacao": "https://www.cga.cw/register/verify/OGL/2024/165/0185",
   "tobique": "https://thetgc.ca/license-holders/",
-  "kahnawake": "https://gamingcommission.ca/interactive-gaming/permit-holders/"
+  "kahnawake": "https://gamingcommission.ca/interactive-gaming/permit-holders/",
+  "curacao_licence_check": "https://www.cga.cw/register/verify/<licence number>"
  },
  "licences": [
   {
@@ -485,6 +486,84 @@
    "entity": "Indigo Nova Ltd.",
    "jurisdiction": "Kahnawake",
    "source_url": "https://gamingcommission.ca/interactive-gaming/permit-holders/",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "stake",
+   "name": "Stake",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/1451/0918",
+   "entity": "Medium Rare N.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/1451/0918",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "shuffle",
+   "name": "Shuffle",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/1337/0628",
+   "entity": "Natural Nine B.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/1337/0628",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "cloudbet",
+   "name": "Cloudbet",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/328/0599",
+   "entity": "Halcyon Super Holdings B.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/328/0599",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "metaspins",
+   "name": "Metaspins",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/1063/0437",
+   "entity": "Metaspins N.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/1063/0437",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "betfury",
+   "name": "BetFury",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/1494/0942",
+   "entity": "Universe B Games B.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/1494/0942",
+   "date_checked": "2026-12-26",
+   "restricted_geo": [],
+   "geo_verified": false,
+   "kyc_status": "unknown"
+  },
+  {
+   "slug": "thunderpick",
+   "name": "Thunderpick",
+   "licence_type": "Curaçao Gaming Authority",
+   "licence_number": "OGL/2024/677/0722",
+   "entity": "Paloma Media B.V.",
+   "jurisdiction": "Curaçao",
+   "source_url": "https://www.cga.cw/register/verify/OGL/2024/677/0722",
    "date_checked": "2026-12-26",
    "restricted_geo": [],
    "geo_verified": false,
