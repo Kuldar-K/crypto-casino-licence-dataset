@@ -1,12 +1,28 @@
 slug,name,licence_type,licence_number,entity,jurisdiction,source_url,date_checked,restricted_geo,geo_verified,kyc_status
-flush,Flush.com,Anjouan,,Fordegens Limitada,Anjouan,,,AF;CA-ON;CA-NB;CN;CU;CF;CD;HT;IR;IQ;IL;LY;MM;KP;RU;SO;SS;SY;GB;US;YE;VE,true,no-kyc-standard
-biggerz,BiggerZ,Anjouan,ALSI-202504023-FI1,CDK PLAY INC SRL (Costa Rica reg. 3-102-919705),Anjouan,,,FR;GB;US,true,no-kyc-standard
-winbolt,Winbolt,Curaçao Gaming Authority,OGL/2024/165/0185,Gareton B.V. (StarzPartners),Curaçao,,2026-12-10,US;GB;ES;FR;NL;BE;PT;PL;CZ;SK;HU;RO;BG;LV;LT;EE;RS;GE;UA;BR;JM;IL;GR;CY;BY;RU,true,risk-based-kyc
-bitstarz,Bitstarz,Curacao Gaming License,OGL/2024/165/0185,,Curaçao,,,US;PR;GR;GB;IM;JE;GI;ES;FR;NL;IL;LT;SK;BE;CW;AO;AL;IQ;JM;UG;PK;IR;PA;LB;ZW;MU;NI;YE;CF;CI;SD;LR;SY;KY;SO;CG;KP;ER;HT;SL;ET;MM;SS;BF;LY;ML;BB;RW;CZ;RS;CU;PT;GE;HU;UA;BY;EE;BG;LV;LI;PL;RO;CY;BR;RU,true,risk-based-kyc
-bets-io,Bets.io,Anjouan,ALSI-202410047-FI2,Tessera Limited S.R.L.,Anjouan,,,,false,no-kyc-standard
-qzino,QZINO,Anjouan,,,Anjouan,,,,false,no-kyc-standard
-cryptocasino,CryptoCasino,Tobique Gaming Commission,0000111,,Tobique,,,,false,no-kyc-standard
-betmode,Betmode,Anjouan,ALSI-202411002-FI1,,Anjouan,,,AT;FR;DE;NL;ES;KM;GB;US,true,required
-crypto-games,Crypto-Games,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
-playbc-fun,PlayBC.fun,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
-jackbit,JackBit,Curacao eGaming,,,Curaçao,,,,false,no-kyc-standard
+flush,Flush.com,Anjouan,,Fordegens Limitada,Anjouan,,2026-12-26,AF;CA-ON;CA-NB;CN;CU;CF;CD;HT;IR;IQ;IL;LY;MM;KP;RU;SO;SS;SY;GB;US;YE;VE,true,no-kyc-standard
+biggerz,BiggerZ,Anjouan,ALSI-202504023-FI1,CDK PLAY INC SRL (Costa Rica reg. 3-102-919705),Anjouan,https://anjouangaming.com/license-register/,2026-12-26,FR;GB;US,true,no-kyc-standard
+winbolt,Winbolt,Curaçao Gaming Authority,OGL/2024/165/0185,Gareton B.V. (StarzPartners),Curaçao,https://www.cga.cw/register/verify/OGL/2024/165/0185,2026-12-26,US;GB;ES;FR;NL;BE;PT;PL;CZ;SK;HU;RO;BG;LV;LT;EE;RS;GE;UA;BR;JM;IL;GR;CY;BY;RU,true,risk-based-kyc
+bitstarz,Bitstarz,Curacao Gaming License,OGL/2024/165/0185,,Curaçao,https://www.cga.cw/register/verify/OGL/2024/165/0185,2026-12-26,US;PR;GR;GB;IM;JE;GI;ES;FR;NL;IL;LT;SK;BE;CW;AO;AL;IQ;JM;UG;PK;IR;PA;LB;ZW;MU;NI;YE;CF;CI;SD;LR;SY;KY;SO;CG;KP;ER;HT;SL;ET;MM;SS;BF;LY;ML;BB;RW;CZ;RS;CU;PT;GE;HU;UA;BY;EE;BG;LV;LI;PL;RO;CY;BR;RU,true,risk-based-kyc
+bets-io,Bets.io,Anjouan,ALSI-202410047-FI2,Tessera Limited S.R.L.,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,no-kyc-standard
+qzino,QZINO,Anjouan,ALSI-202503015-FI1,CG Universe Limitada,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,no-kyc-standard
+cryptocasino,CryptoCasino,Tobique Gaming Commission,0000111,,Tobique,https://thetgc.ca/license-holders/,2026-12-26,,false,no-kyc-standard
+betmode,Betmode,Anjouan,ALSI-202411002-FI1,ONCHAIN Technologies Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,AT;FR;DE;NL;ES;KM;GB;US,true,required
+crypto-games,Crypto-Games,Curacao eGaming,,,Curaçao,,2026-12-26,,false,no-kyc-standard
+playbc-fun,PlayBC.fun,Curacao eGaming,,,Curaçao,,2026-12-26,,false,no-kyc-standard
+jackbit,JackBit,Curacao eGaming,,,Curaçao,,2026-12-26,,false,no-kyc-standard
+bcgame,BC.Game,Anjouan,ALSI-202410011-FI1,Twocent Technology Limited,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+roobet,Roobet,Anjouan,ALSI-202507005-FI1,Ultima Spins Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+rollbit,Rollbit,Anjouan,ALSI-042308006-FII,Acacia Tech Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+duelbits,Duelbits,Anjouan,ALSI-112310013-FI5,Elevated Entertainment Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+vave,Vave,Anjouan,ALSI-202505032-FI2,Neomatrix Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+coinpoker,CoinPoker,Anjouan,ALSI-202412004-FI1,PRECISE INTERACTIVE INC,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+csgopositive,CSGOPositive,Anjouan,ALSI-202502008-FI1,Positive Gaming Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+sportaza,Sportaza,Anjouan,ALSI-202606064-FI2,Rocketship Ventures SRL,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+wild,Wild.io,Anjouan,ALSI-202504044-FI2,Stack Gaming Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+1xbit,1xBit,Anjouan,ALSI-202409027-FI2,OCEAVENTURE LIMITED,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+sportsbet-io,Sportsbet.io,Anjouan,ALSI-202509076-FI2,EZ Spins Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+bitcasino-io,Bitcasino.io,Anjouan,ALSI-202509076-FI2,EZ Spins Ltd,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+degen,Degen,Anjouan,ALSI-202509061-FI2,Degen Legend Limitada,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+fairspin,FairSpin,Anjouan,ALSI-202508047-FI2,Sorta Group Limitada,Anjouan,https://anjouangaming.com/license-register/,2026-12-26,,false,unknown
+22bet,22Bet,Kahnawake Gaming Commission,,Starsten Limited,Kahnawake,https://gamingcommission.ca/interactive-gaming/permit-holders/,2026-12-26,,false,unknown
+casinodays,Casino Days,Kahnawake Gaming Commission,,Indigo Nova Ltd.,Kahnawake,https://gamingcommission.ca/interactive-gaming/permit-holders/,2026-12-26,,false,unknown
