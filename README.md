@@ -1,6 +1,6 @@
 # crypto-casino-licence-dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626775.svg)](https://doi.org/10.5281/zenodo.25626775)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626775.svg)](https://doi.org/10.5281/zenodo.25626775) [![DOI](https://img.shields.io/badge/Figshare-10.6084%2Fm9.figshare.35496133-blue.svg)](https://doi.org/10.6084/m9.figshare.35496133)
 
 Neutral licence and market-access fields for 33 crypto and iGaming operators, compiled from the CryptoGambling.best review snapshot and from official regulator registers. MIT licensed.
 
@@ -91,4 +91,5 @@ See [How we rate](https://cryptogambling.best/how-we-rate/) for the five-pillar 
 ## Citation
 
 Archived on Zenodo: concept DOI (all versions) https://doi.org/10.5281/zenodo.25626775 — this release v1.0.0: https://doi.org/10.5281/zenodo.25626776
+Archived on Figshare: https://doi.org/10.6084/m9.figshare.35496133
 Archived source snapshot on Software Heritage: `swh:1:snp:1456f61a1650922a26120be47f8d8f708520f5e0`
